@@ -1,2 +1,5 @@
 # Clearpath-Analytics
 Healthcare operations dashboard for a behavioral health facility 
+
+
+I built ClearPath Analytics — a healthcare operations dashboard for a behavioral health facility — using Next.js 14, TypeScript, and an AI query layer backed by Claude. The entire project was built with Claude Code: I used a CLAUDE.md file to maintain persistent context about the data model, HIPAA constraints, and component conventions across sessions, which let Claude Code make consistent architecture decisions (e.g. keeping chart components as 'use client' and everything else server-side). The AI query bar lets operators ask plain-English questions like "which counselor has the best discharge outcomes?" and gets back specific, scoped answers — not a generic chat wrapper, but a domain-constrained analyst that flags out-of-scope questions. Claude Code cut what would've been a 3-day build to about 6 hours, and the CLAUDE.md-driven workflow is something I'd use on every production project going forward. 
